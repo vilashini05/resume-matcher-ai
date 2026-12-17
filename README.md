@@ -113,4 +113,7 @@ Generated JSONL files will be saved in `data/synthetic/`.
 
 ## Run Tests
 
-Run the following command
+Run the following command from the project root:
+
+```bash
+python -m pytest tests/test_data_gen.py -v
